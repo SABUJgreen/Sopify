@@ -1,0 +1,177 @@
+--- page 1 ---
+2- Days Intensive Shopify Training
+Goal: Build 1 fully functional, professional Shopify store (Pick any niche: Beauty, Fashion,
+Clothing , Dropshopping(General Store) , Baby, Sport, etc) with correct structure, branding,
+apps, and full customer journey — exactly like a real client project.
+Niche Rule : Pick any niche of your choice, but it must have 3–10 products, clear
+target customer.
+DAY 1 — FOUNDATION + STORE STRUCTURE
+(10–12 Hours)
+1⃣ Setup & Environment (1 Hour)
+Objective: Prepare all tools and accounts correctly.
+● Create new Shopify Partner Account (fresh email)
+● Create Development Store
+● Enable:
+○ Password protection
+○ Development store mode (no payments required)
+● Choose Theme:
+○ Use Dawn theme or any Paid theme
+○ Setup basic structure: Home / Catalog (Shop All) / Collections /
+Contact / Track Order (optional)
+· ○Rename store (eg. Clothing Brand name,Pet Brand name related to niche)
+○ Set timezone, currency, and basic store info
+● Rename store (Like Clothing Brand name,Pet Brand name related to your niche)
+● Set timezone, currency, and basic store info
+● Setup Navigation: Main menu + Footer men
+● Create essential pages placeholders: About, Contact, FAQ, Shipping, Returns, Privacy
+Policy,Terms of Service
+● Domain Basics (overview): Shopify domain vs Custom domain
+
+--- page 2 ---
+2⃣ Brand Identity & Planning (1 Hour)
+Objective: Build a professional brand foundation before designing.
+● Decide Niche + Sub-niche (Example: Pet → Dogs / Beauty → Skincare / etc)
+Define:
+○ Brand name
+○ Define Target customer (age, needs, budget)
+○ Define Brand voice (premium / playful / minimal / bold)
+● Create:
+○ Logo (AI tool or Canva)
+○ Color palette (Primary / Secondary / Accent)
+○ Font pairing (Heading + Body)
+Deliverables:
+● Logo (PNG + transparent)
+● Color palette reference
+● Font choices
+3⃣ Product Research & Import (2 Hours)
+Objective: Add real, sellable products..
+● Choose 3–5 high-quality products (supplier/source of choice; AliExpress is an example)
+Each product must include:
+● Product Type / Vendor / Tags (for filters + collections)
+● Collections mapping (which collection each product belongs to)
+● Shipping info snippet (short line: processing + delivery estimate)
+● SEO fields: meta title + meta description (basic)
+● Criteria:
+○ Good reviews
+○ Clear images
+○ Solves a problem
+
+--- page 3 ---
+● Import using:
+○ CSV import
+OR
+○ Manual creation (preferred for control)
+● Each product must include:
+○ Optimized title
+○ Clear description (benefits + features)
+○ Proper images
+○ Variants (if applicable)
+○ Pricing & compare price
+○ SKU + inventory setup
+Key E-commerce Elements for Conversion:
+● Sticky Add-to-Cart Button: (Dependent on theme capabilities)
+● Trust Signals: Utilize trust badges (either as simple icons or within a dedicated theme
+section).
+● Announcement Bar: Communicate key information like current offers and shipping
+details.
+● Email Collection: Implement an email capture pop-up.
+● Discount Strategies: Offer various discount types, including percentage-off, fixed
+amount, free shipping, and Buy One, Get One (BOGO) options, using relevant apps as
+needed.
+4⃣ Essential App Setup (1.5 Hours)
+Install and configure:
+● Judge.me Reviews
+● Shopify Search & Discovery
+● Shopify Bundles
+● Shopify Marketplace Connect
+● Shopify Subscriptions
+● Labeler – Product Labels
+Configure each app properly:
+● Enable widgets
+● Adjust design to match brand
+● Test functionality
+
+--- page 4 ---
+Hero section (banner + CTA)
+● Featured collections
+● Best-selling products
+● Benefits / USP section
+● Testimonials
+● Newsletter signup
+● Footer (policies + social links)
+Also create:
+● About Us
+● Contact Us
+● FAQ
+● Shipping & Returns
+6⃣ AI Assistance & Optimization (1 Hour)
+Use Shopify Sidekick AI for:
+● Section layout suggestions
+● Copy improvements
+● Navigation optimization
+● SEO descriptions
+Use AI-generated sections where helpful/needed.
+
+--- page 5 ---
+DAY 2 — POLISHING, TESTING & DELIVERY
+(10–12 Hours)
+7⃣ Product Page & UX Optimization (2 Hours)
+Focus on:
+● Clean image galleries
+● Variant selectors
+● Sticky add-to-cart
+● Trust badges
+● Reviews positioning
+● Mobile responsiveness
+8⃣ Cart, Checkout & Flow Testing (1.5 Hours)
+Test full customer journey:
+● Homepage → Product → Cart → Checkout
+● Cart upsells
+● Shipping calculations
+● Discount codes
+● Checkout behavior
+(Use test mode — no real payments required)
+9⃣ Visual & Technical Refinement (2 Hours)
+● Fix spacing, padding, alignment
+● Match colors exactly
+● Improve typography
+● Ensure consistent buttons & icons
+● Optimize image sizes
+● Test on mobile + desktop
+
+--- page 6 ---
+Final Review & QA (1.5 Hours)
+● Check every page manually
+● Remove placeholder content
+● Confirm all links work
+● Validate brand consistency
+● Shipping rate appears
+● Discount applies correctly
+Deliverables Preparation (1 Hour)
+Prepare final submission:
+✅ Partner account access OR collaborator invite
+✅ Shopify preview link + password
+✅ Product CSV file
+Image folders:
+● Original images
+● Background-removed images
+✅Store ready for review
+Core Learning Objectives: 2-Day Intensive Shopify Training
+1. Shopify Theme Analysis: Investigate and understand the characteristics of top-selling
+Shopify themes and the key factors contributing to their popularity and success.
+2. Case Studies of Successful Brands: Examine the Shopify stores of major, established
+brands.
+3. Dropshipping Model Exploration: Define and differentiate the concept of dropshipping
+across various business structures, including:
+○ Branded Stores
+○ General Stores
+○ Single Product Stores
+
+--- page 7 ---
+🎯
+Final Objective
+By the end of Day 2, you must deliver:
+✔ One complete, professional Shopify store
+✔ Fully functional customer journey
+✔ Clean UI/UX and strong branding
+✔ Ready for real-world deployment

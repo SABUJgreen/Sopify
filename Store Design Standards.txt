@@ -1,0 +1,82 @@
+--- page 1 ---
+Additional Store Design Guidelines (Important)
+To create a professional and visually balanced Shopify store, pay close attention to
+color usage, layout, and page structure. Study how successful brands design their
+stores and apply similar principles.
+Password for the Store should be: Test@123
+1. Color Palette Usage
+Every professional store follows a structured color palette system.
+When selecting your brand colors:
+• Use 3 main colors for the entire store
+• These should include:
+→ Primary Color (Main brand color)
+→ Secondary Color (Support color)
+→ Accent Color (Highlight color for buttons, offers, CTAs)
+Recommended Color Ratio
+Professional stores usually follow this ratio:
+• 60% Primary Color → Main background and dominant sections
+• 30% Secondary Color → Supporting sections and backgrounds
+• 10% Accent Color → Buttons, highlights, CTA elements
+Observe stores on the internet carefully and notice how they apply color hierarchy
+across sections. The goal is to keep the design clean, balanced, and visually appealing.
+2. Study Other Stores Carefully
+Before designing your store:
+
+--- page 2 ---
+• Analyze successful stores in your niche
+• Look at their homepages and product pages
+• Observe how they use:
+→ Colors
+→ Spacing
+→ Fonts
+→ Sections
+→ Product layouts
+→ Trust signals
+Your goal is not to copy, but to understand what makes a store look professional and
+high-converting.
+3. Home Page Structure
+Your homepage should feel complete and detailed, not short or empty.
+Make sure to:
+• Add multiple sections to create a longer homepage
+• Showcase products, benefits, and brand story
+• Guide the customer through the store visually
+Examples of useful sections:
+• Hero banner with CTA
+• Featured collections
+• Best-selling products
+• Benefits / USP section
+• Product highlights
+• Customer testimonials
+• Trust badges
+• Newsletter signup
+A longer, structured homepage improves the customer experience and makes the brand
+look more professional.
+4. Using Shopify AI
+
+--- page 3 ---
+You are encouraged to use Shopify AI tools to improve your store.
+Use Shopify AI to:
+• Generate new sections for the homepage
+• Improve product descriptions
+• Optimize layout ideas
+• Generate better copywriting
+If you want additional sections that are not available in the theme, use Shopify AI to help
+generate them.
+5. Fonts & Typography
+Choose fonts that match the brand style of your niche.
+For example:
+• Fashion brands → Elegant / modern fonts
+• Tech brands → Clean / minimal fonts
+• Kids brands → Friendly / playful fonts
+Best practice:
+• Use one font for headings
+• Use one font for body text
+Avoid using too many fonts as it makes the store look unprofessional.
+6. Overall Design Focus
+Your main focus should always be:
+• Clean layout
+• Strong branding
+• Professional design
+• Good visual hierarchy
+• Realistic e-commerce experience
+The store should look like a real brand that is ready to sell products, not just a test store.
